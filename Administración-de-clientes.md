@@ -4,13 +4,13 @@ La interacción con los clientes está centralizada en un formulario, el cual ll
 
 Está diseñado para presentar la información de manera intuitiva, priorizando la de mayor relevancia, haciendo que el usuario se transforme en una afinada pieza de la compleja maquinaria que es la atención al cliente, optimizando tiempos de respuesta para atender a sus clientes de la mejor forma posible.
 De este formulario usted puede visualizar:
-	El contrato suscrito y todas las sucesivas modificaciones.
-	Los datos ingresados.
-	Los comprobantes que se le emitieron tal como le llegaron al cliente.
-	Los movimientos de la cuenta corriente.
-	Las órdenes de trabajos pendientes y cumplidas.
-	El estado en que el cliente se encuentra.
-	Los equipos que tienen por instalar.
-	Los equipos que tienen instalados.
-	Qué servicios tiene instalado en cada equipo, el estado lógico en cada uno de ellos.
-	Y cualquier otro atributo que se haya ingresado.
+* 	El contrato suscrito y todas las sucesivas modificaciones.
+* 	Los datos ingresados.
+* 	Los comprobantes que se le emitieron tal como le llegaron al cliente.
+* 	Los movimientos de la cuenta corriente.
+* 	Las órdenes de trabajos pendientes y cumplidas.
+* 	El estado en que el cliente se encuentra.
+* 	Los equipos que tienen por instalar.
+* 	Los equipos que tienen instalados.
+* 	Qué servicios tiene instalado en cada equipo, el estado lógico en cada uno de ellos.
+* 	Y cualquier otro atributo que se haya ingresado.
